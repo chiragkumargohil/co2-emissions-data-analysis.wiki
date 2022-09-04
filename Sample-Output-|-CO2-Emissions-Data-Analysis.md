@@ -1,5 +1,3 @@
-## Sample Output
-
 You can view the result as shown below when you execute the [main.py](main.py) file on your device.
 
 ```
